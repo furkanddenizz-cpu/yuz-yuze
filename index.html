@@ -10,10 +10,11 @@
 <meta property="og:title" content="Yüz Yüze · Güzellik salonu">
 <meta property="og:description" content="Gel, yüz yüze bakalım. Ayrancı, Ankara.">
 <meta property="og:type" content="website"><meta property="og:locale" content="tr_TR"><meta property="og:image" content="https://furkanddenizz-cpu.github.io/yuz-yuze/img/onizleme.jpg"><meta property="og:url" content="https://furkanddenizz-cpu.github.io/yuz-yuze/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-26 -20 160 200'%3E%3Cpath d='M14 60V118a42 42 0 0 0 84 0V60' fill='none' stroke='%2317211F' stroke-width='24' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='14' r='16' fill='%23AE3913'/%3E%3Ccircle cx='80' cy='14' r='16' fill='%23AE3913'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-20 0 240 240'%3E%3Cpath d='M100 4C42 4 10 46 10 104C10 176 58 236 100 236Z' fill='%2317211F'/%3E%3Cpath d='M34 106C42 128 72 128 80 106' fill='none' stroke='%23E8B48F' stroke-width='15' stroke-linecap='round'/%3E%3Cpath d='M100 168C92 160 82 162 66 178C78 194 90 200 100 200Z' fill='%23E8B48F'/%3E%3Cg transform='translate(200 0) scale(-1 1)'%3E%3Cpath d='M100 4C42 4 10 46 10 104C10 176 58 236 100 236Z' fill='%23E8B48F'/%3E%3Cpath d='M34 106C42 128 72 128 80 106' fill='none' stroke='%2317211F' stroke-width='15' stroke-linecap='round'/%3E%3Cpath d='M100 168C92 160 82 162 66 178C78 194 90 200 100 200Z' fill='%23AE3913'/%3E%3C/g%3E%3C/svg%3E">
+<script>if(!matchMedia("(prefers-reduced-motion:reduce)").matches&&/^#?(acilis)?$/.test(location.hash))document.documentElement.classList.add("gir")</script>
 <link rel="preload" as="image" href="img/yuz_t.webp" media="(max-width:899px)"><link rel="preload" as="image" href="img/yuz.webp" media="(min-width:900px)">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'"><noscript><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet"></noscript>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BeautySalon","name":"Yüz Yüze","description":"Ayrancı'da güzellik salonu","address":{"@type":"PostalAddress","addressLocality":"Çankaya","addressRegion":"Ankara","addressCountry":"TR"},"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"10:00","closes":"20:00"},"priceRange":"700-7.500 TL"}</script>
 <style>
 :root{--serin:#DFE6E3;--koyu:#17211F;--ten:#E8B48F;--hurma:#AE3913;--cam:#4C5F5A;--ust:64px;--y:20px}
@@ -39,7 +40,16 @@ h2:focus,h1:focus{outline:none}:focus-visible{outline:3px solid var(--hurma);out
 #menu p{margin-top:auto;padding-top:14px;font-size:14px;color:#b7c4bf}#menu p a{all:unset;cursor:pointer;text-decoration:underline}
 .menu #menu{visibility:visible;transition-delay:0s}.menu #menu b{transform:none!important}.menu #menu div{opacity:1;transition:opacity .25s .25s}
 /* marka simgesi: yarıların arasında görünür */
-#simge{position:fixed;z-index:1;left:0;top:0;width:122px;height:91px;margin:-45px 0 0 -61px;opacity:0;pointer-events:none}
+#simge{position:fixed;z-index:1;left:0;top:0;width:88px;height:106px;margin:-53px 0 0 -44px;opacity:0;pointer-events:none}
+/* logo açılışı: yarılar iki yandan gelir, birleşir, perdeyle birlikte açılır */
+#giris{display:none;position:fixed;inset:0;z-index:40;overflow:hidden;cursor:pointer;--m:50vw;--g:180px;--w:236px}.gir #giris{display:block}
+@supports (width:round(down,1px,1px)){#giris{--m:round(down,50vw,1px)}}
+#giris div{position:absolute;top:0;bottom:0;background:var(--serin);transition:transform .7s cubic-bezier(.65,0,.3,1);will-change:transform}#giris .l{left:0;width:var(--m);--y:-1}#giris .r{left:var(--m);right:0;--y:1}
+#giris svg{position:absolute;overflow:visible;animation:gir .85s cubic-bezier(.16,.84,.3,1) both}#giris .l svg{left:100%}#giris .r svg{left:0}
+#giris .g{width:var(--g);height:calc(var(--g)*1.2);margin-left:calc(var(--g)/-2);top:calc(46% - var(--g)*.8);animation-delay:.15s}#giris .w{width:var(--w);height:calc(var(--w)*.259);margin-left:calc(var(--w)/-2);top:calc(46% + var(--g)*.56);animation-delay:.3s}
+@keyframes gir{from{transform:translateX(calc(var(--y)*(50vw + var(--w))))}}
+#giris.ac .l{transform:translateX(-100%) translateX(-60px)}#giris.ac .r{transform:translateX(100%) translateX(60px)}
+@media(min-width:900px){#giris{--g:210px;--w:290px}}@media(max-height:560px){#giris{--g:120px;--w:190px}}
 /* bölümler */
 .v{position:fixed;z-index:2;inset:0;display:none;overflow-x:hidden;overflow-y:auto;scrollbar-width:none}.v::-webkit-scrollbar{display:none}.v.var{display:block}
 .f{position:relative;overflow:hidden}.y{position:absolute;inset:0;overflow:hidden}.y.l{clip-path:inset(0 calc(100% - var(--o,50%) - 1px) 0 0)}.y.r{clip-path:inset(0 0 0 var(--o,50%))}
@@ -112,8 +122,9 @@ dialog{margin:auto;border:0;border-radius:20px;padding:24px;width:min(460px,calc
 <body>
 <header id="ust"><a class="lg" href="#acilis" aria-label="Yüz Yüze, ana sayfa"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 896 232"><path d="M14 60V118a42 42 0 0 0 84 0V60 M98 60V172a42 42 0 0 1 -78 21M140 60V118a42 42 0 0 0 84 0V60M262 60H338L262 160H338" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/><circle cx="158" cy="18" r="14" fill="#AE3913"/><circle cx="206" cy="18" r="14" fill="#AE3913"/><g transform="translate(418 0)"><path d="M14 60V118a42 42 0 0 0 84 0V60 M98 60V172a42 42 0 0 1 -78 21M140 60V118a42 42 0 0 0 84 0V60M262 60H338L262 160H338M376 112H460a43 50 0 1 0 -14 34" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/><circle cx="158" cy="18" r="14" fill="#AE3913"/><circle cx="206" cy="18" r="14" fill="#AE3913"/></g></svg></a><nav aria-label="Ana menü"></nav><button id="mb" aria-label="Menü" aria-expanded="false" aria-controls="menu"><i></i><i></i></button></header>
 <div id="menu"><b></b><b></b><div></div></div>
-<svg id="simge" viewBox="-4 -6 244 182" aria-hidden="true"><path d="M12 60V118a42 42 0 0 0 84 0V60M140 60V118a42 42 0 0 0 84 0V60" fill="none" stroke="#17211F" stroke-width="24" stroke-linecap="round"/><g fill="#AE3913"><circle cx="28" cy="14" r="15"/><circle cx="80" cy="14" r="15"/><circle cx="156" cy="14" r="15"/><circle cx="208" cy="14" r="15"/></g></svg>
+<svg id="simge" viewBox="0 0 200 240" aria-hidden="true"><path d="M100 4C42 4 10 46 10 104C10 176 58 236 100 236Z" fill="#17211F"/><g fill="none" stroke="#E8B48F" stroke-width="6" stroke-linecap="round"><path d="M34 91C44 80 64 78 80 86M36 116C44 130 70 131 80 118M41 124l-7 7M54 129l-3 9M68 128l3 8"/></g><path d="M100 178C95 172 88 172 74 183C82 194 91 198 100 198Z" fill="#E8B48F"/><g transform="translate(200 0) scale(-1 1)"><path d="M100 4C42 4 10 46 10 104C10 176 58 236 100 236Z" fill="#E8B48F"/><g fill="none" stroke="#17211F" stroke-width="6" stroke-linecap="round"><path d="M34 91C44 80 64 78 80 86M36 116C44 130 70 131 80 118M41 124l-7 7M54 129l-3 9M68 128l3 8"/></g><path d="M100 178C95 172 88 172 74 183C82 194 91 198 100 198Z" fill="#AE3913"/></g></svg>
 <main id="ana"></main>
+<div id="giris" aria-hidden="true"><div class="l"><svg class="g" viewBox="0 0 200 240"><path d="M100 4C42 4 10 46 10 104C10 176 58 236 100 236Z" fill="#17211F"/><g fill="none" stroke="#E8B48F" stroke-width="6" stroke-linecap="round"><path d="M34 91C44 80 64 78 80 86M36 116C44 130 70 131 80 118M41 124l-7 7M54 129l-3 9M68 128l3 8"/></g><path d="M100 178C95 172 88 172 74 183C82 194 91 198 100 198Z" fill="#E8B48F"/></svg><svg class="w" viewBox="0 0 896 232"><path d="M14 60V118a42 42 0 0 0 84 0V60 M98 60V172a42 42 0 0 1 -78 21M140 60V118a42 42 0 0 0 84 0V60M262 60H338L262 160H338" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/><circle cx="158" cy="18" r="14" fill="#AE3913"/><circle cx="206" cy="18" r="14" fill="#AE3913"/></svg></div><div class="r"><svg class="g" viewBox="0 0 200 240"><g transform="translate(200 0) scale(-1 1)"><path d="M100 4C42 4 10 46 10 104C10 176 58 236 100 236Z" fill="#E8B48F"/><g fill="none" stroke="#17211F" stroke-width="6" stroke-linecap="round"><path d="M34 91C44 80 64 78 80 86M36 116C44 130 70 131 80 118M41 124l-7 7M54 129l-3 9M68 128l3 8"/></g><path d="M100 178C95 172 88 172 74 183C82 194 91 198 100 198Z" fill="#AE3913"/></g></svg><svg class="w" viewBox="0 0 896 232"><g transform="translate(418 0)"><path d="M14 60V118a42 42 0 0 0 84 0V60 M98 60V172a42 42 0 0 1 -78 21M140 60V118a42 42 0 0 0 84 0V60M262 60H338L262 160H338M376 112H460a43 50 0 1 0 -14 34" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/><circle cx="158" cy="18" r="14" fill="#AE3913"/><circle cx="206" cy="18" r="14" fill="#AE3913"/></g></svg></div></div>
 <dialog id="pen" aria-labelledby="penb"></dialog>
 <noscript><p style="padding:90px 20px">Yüz Yüze, Ayrancı'da güzellik salonu. Salı-Pazar 10.00-20.00. Siteyi gezmek için JavaScript'i açın.</p></noscript>
 <script>
@@ -185,7 +196,7 @@ mas.addEventListener('change',()=>{yukle(su);hepsi()});
 const hepsi=async()=>{for(const v of SIRA)await yukle(v)};
 
 /* ---- Buluşma: yarılar açılır, marka görünür, yeni yarılar ortada buluşur (en çok 0,8 sn) ---- */
-let su=null,mesgul=false,sira=null;
+let su=null,mesgul=false,sira=null,giris=document.documentElement.classList.contains('gir');
 const EG='cubic-bezier(.5,0,.75,0)',EV='cubic-bezier(.16,.84,.3,1)';
 const yarim=v=>{const f=$('.f',v);return f?[$('.y.l',v),$('.y.r',v),f]:[$('.k>.a',v),$('.k>.b',v),$('.k',v)]};
 // kesik çizgi tam piksele otursun, ortada iz kalmasın
@@ -204,7 +215,7 @@ async function gec(h){
  document.body.classList.remove('menu');$('#mb').setAttribute('aria-expanded',false);
  const hazir=Promise.race([yukle(v),new Promise(r=>setTimeout(r,2500))]);let g1,g2,s1;
  const yaz=()=>{ye.classList.add('var');ye.scrollTop=0;hizala(ye);if(v=='randevu')randevuAc(alt);if(v=='test')testBas();$('#ust').classList.toggle('acik',v=='acilis')};
- if(az.matches||document.hidden){await hazir;es&&es.classList.remove('var');yaz()}
+ if(az.matches||document.hidden||(!su&&giris)){await hazir;es&&es.classList.remove('var');yaz()}
  else{
   const c0=es?orta(es):null;
   if(es){g1=git(es);s1=sim.animate([{opacity:0,transform:`translate(${c0[0]}px,${c0[1]}px) scale(.8)`},{opacity:1,transform:`translate(${c0[0]}px,${c0[1]}px)`}],{duration:200,fill:'both'});await g1.ac(200);await hazir;es.classList.remove('var');es.classList.remove('canli');g1.bit()}
@@ -316,7 +327,13 @@ function gonder(m){
  p.showModal();$('button',p).onclick=()=>p.close();
 }
 $('#pen').onclick=o=>{if(o.target.id=='pen')o.target.close()};
-gec(yol());
+/* ---- logo açılışı: yalnız ana sayfaya girince; dokunma, tekerlek ya da tuş beklemeden açar ---- */
+{const k=$('#giris');if(!giris)k.remove();else{
+ let acildi=0;const ilk=gec(yol());
+ const ac=()=>{if(acildi)return;acildi=1;removeEventListener('keydown',ac);kilit=Date.now()+950;k.classList.add('ac');setTimeout(()=>{k.remove();giris=false},720)};
+ k.onclick=ac;['wheel','touchstart','touchend'].forEach(o=>k.addEventListener(o,x=>{x.stopPropagation();if(o!='touchstart')ac()},{passive:true}));addEventListener('keydown',ac);
+ Promise.all([ilk,...k.getAnimations({subtree:true}).map(a=>a.finished.catch(()=>{}))]).then(()=>setTimeout(ac,400));setTimeout(ac,4000)}}
+giris||gec(yol());
 </script>
 </body>
 </html>
